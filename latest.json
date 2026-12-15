@@ -1,11 +1,11 @@
 {
-    "version":  "0.4.0",
-    "notes":  "新功能：「设置」里可以检查更新，直接装上新版。新版装在原来的位置，书架和设置都保留。\nNew: check for updates in Settings and install the new version directly. It installs over the old one and keeps your shelf and settings.",
-    "pub_date":  "2026-12-14T17:30:09Z",
+    "version":  "0.4.1",
+    "notes":  "这一版 App 本身没有变化，只更新了说明文件。\nThis version makes no changes to the app itself; only the documentation was updated.",
+    "pub_date":  "2026-12-15T17:07:57Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM09JOExENnYzelAyQzFqMkc3emRwb3gyQ0NsVDZlVWc1d3h2RUxZU2ZHS0VtSmhqVUpmelA5VVNOalhEQ3BuUGhJRG1HUVcwQ0pVNGw3dE1ENUN2bEpqbEE3UTlHUndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjY5MTQ3CWZpbGU6Q29taWMgUGFuZWwgUmVhZGVyXzAuNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMApWTU1ia3Zscm1FQTVzWjRYSlVhZWFXYm5OQXoxMU8vWDhOSmVSVExESE9xTjVrT3dBR2tKNzdTT0lDRFhQenBPSTk3NDl1RnNwbzZsdlRIc3hFR1RCUT09Cg==",
-                                             "url":  "https://raw.githubusercontent.com/SkorpionP/comicReader-updates/main/releases/0.4.0/ComicPanelReader_0.4.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM09JOExENnYzekdLSlF1ZWRvSVd3Nmc5bDZacFA0eEt3anNrNlY1bnpNQzkvcXM5KzE0ZlB5bUV6OG9OSjcxK2lGaGVXVFJKZWd1ZkRPZnB4VmlrRnMzVGVWaC9ZUmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU0MzcyCWZpbGU6Q29taWMgUGFuZWwgUmVhZGVyXzAuNC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMQpDOGE0ODJFa0txQzg3YUFwTkJuZVUzbXJKUElGSmN3ZTQ4NHRhcTJ4djAwaEl0dGUrMzRIRVFIY25KZzRHRHVENEhSRDJoN3lxeENvbWQyNVAyV3ZEZz09Cg==",
+                                             "url":  "https://raw.githubusercontent.com/SkorpionP/comicReader-updates/main/releases/0.4.1/ComicPanelReader_0.4.1_x64-setup.exe"
                                          }
                   }
 }
